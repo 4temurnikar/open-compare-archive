@@ -1,10 +1,10 @@
 {
  "date": "2026-12-16",
  "sigVersion": 1,
- "at": "2026-12-15T13:34:52.542Z",
- "listed": 19761,
- "priced": 19761,
- "new": 525,
+ "at": "2026-12-16T08:10:42.462Z",
+ "listed": 19697,
+ "priced": 19697,
+ "new": 595,
  "price": 0,
  "unconfirmed": 0,
  "meta": 0,
@@ -13,6 +13,6 @@
  "back": 1,
  "rebase": 0,
  "collisions": 0,
- "series": 22385,
+ "series": 22455,
  "flag": null
 }
