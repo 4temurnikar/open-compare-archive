@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-22",
+ "sigVersion": 1,
+ "at": "2026-12-21T23:45:15.229Z",
+ "listed": 21845,
+ "priced": 21845,
+ "new": 180,
+ "price": 142,
+ "unconfirmed": 0,
+ "meta": 0,
+ "ver": 0,
+ "gone": 90,
+ "back": 2,
+ "rebase": 0,
+ "collisions": 3472,
+ "series": 27185,
+ "flag": null
+}
